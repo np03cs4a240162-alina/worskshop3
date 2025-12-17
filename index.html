@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Movie CRUD App</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #f4f4f4;
+        padding: 20px;
+      }
+      .container {
+        max-width: 600px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+      }
+      input,
+      button {
+        width: 100%;
+        padding: 8px;
+        margin: 6px 0;
+      }
+      .movie-item {
+        background: #eee;
+        padding: 10px;
+        margin: 8px 0;
+        border-radius: 4px;
+      }
+      button {
+        background: green;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      .delete {
+        background: red;
+        margin-left: 5px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>🎬 Movie CRUD App</h2>
+
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search by title or genre"
+      />
+
+      <div id="movie-list"></div>
+
+      <h3>Add Movie</h3>
+      <form id="add-movie-form">
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="text" id="genre" placeholder="Genre" required />
+        <input type="number" id="year" placeholder="Year" required />
+        <button type="submit">Add Movie</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

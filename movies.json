@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "0fe4",
+      "title": "alina",
+      "genre": "happpiest",
+      "year": 2000
+    }
+  ]
+}
